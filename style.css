@@ -1,0 +1,58 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f8f8f8;
+    color: #333;
+}
+header {
+    background-color: #000;
+    text-align: center;
+    padding: 20px;
+}
+.logo {
+    max-width: 200px;
+}
+.sobre, .campanha, .produtos {
+    padding: 40px;
+    background-color: #fff;
+    margin: 20px;
+    border-radius: 10px;
+}
+blockquote {
+    font-style: italic;
+    color: #e91e63;
+    margin-top: 20px;
+}
+.whatsapp {
+    display: inline-block;
+    background-color: #e91e63;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+.carrossel {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+}
+.item {
+    min-width: 250px;
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+.item img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
